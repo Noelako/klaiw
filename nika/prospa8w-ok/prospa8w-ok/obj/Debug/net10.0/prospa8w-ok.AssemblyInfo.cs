@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("prospa8w-ok")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c89e38e7593ed0666ec18110227c987fbda99162")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1aa70f1a0ada9ec5f3f6c1560c6d94d2d81092f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("prospa8w-ok")]
 [assembly: System.Reflection.AssemblyTitleAttribute("prospa8w-ok")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
