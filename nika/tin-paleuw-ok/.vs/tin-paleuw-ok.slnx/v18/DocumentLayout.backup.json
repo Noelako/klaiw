@@ -7,8 +7,8 @@
       "RelativeMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|solutionrelative:tin-paleuw-ok\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|c:\\users\\praktiki3\\git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\delete-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|solutionrelative:tin-paleuw-ok\\delete-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|c:\\users\\praktiki3\\git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\insert-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|solutionrelative:tin-paleuw-ok\\insert-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|c:\\users\\praktiki3\\git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\select-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,12 +19,8 @@
       "RelativeMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|solutionrelative:tin-paleuw-ok\\weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|c:\\users\\praktiki3\\git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\readyweirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|solutionrelative:tin-paleuw-ok\\readyweirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|c:\\users\\praktiki3\\git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\insert-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|solutionrelative:tin-paleuw-ok\\insert-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|c:\\users\\praktiki3\\git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\delete-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{316D6FF9-D23E-19D9-9585-FB9DFEEB6C08}|tin-paleuw-ok\\tin-paleuw-ok.csproj|solutionrelative:tin-paleuw-ok\\delete-weirdos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
@@ -44,14 +40,15 @@
               "RelativeDocumentMoniker": "tin-paleuw-ok\\select-weirdos.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\select-weirdos.cs",
               "RelativeToolTip": "tin-paleuw-ok\\select-weirdos.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwBkAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T13:05:59.816Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "delete-weirdos.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\delete-weirdos.cs",
               "RelativeDocumentMoniker": "tin-paleuw-ok\\delete-weirdos.cs",
@@ -60,33 +57,21 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T12:57:04.727Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "insert-weirdos.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\insert-weirdos.cs",
               "RelativeDocumentMoniker": "tin-paleuw-ok\\insert-weirdos.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\insert-weirdos.cs",
               "RelativeToolTip": "tin-paleuw-ok\\insert-weirdos.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T12:55:30.869Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "readyweirdos.cs",
-              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\readyweirdos.cs",
-              "RelativeDocumentMoniker": "tin-paleuw-ok\\readyweirdos.cs",
-              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\readyweirdos.cs",
-              "RelativeToolTip": "tin-paleuw-ok\\readyweirdos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T12:20:45.62Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -94,12 +79,13 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\Program.cs",
               "RelativeDocumentMoniker": "tin-paleuw-ok\\Program.cs",
-              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\Program.cs",
-              "RelativeToolTip": "tin-paleuw-ok\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABRAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\tin-paleuw-ok\\tin-paleuw-ok\\Program.cs*",
+              "RelativeToolTip": "tin-paleuw-ok\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T11:11:52.837Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -112,7 +98,8 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T11:37:12.978Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }

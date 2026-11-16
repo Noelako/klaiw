@@ -1,0 +1,6 @@
+@sql__C__API_HostAddress = http://localhost:5055
+
+GET {{sql__C__API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

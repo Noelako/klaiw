@@ -1,0 +1,6 @@
+@prospa8w_ok_HostAddress = http://localhost:5044
+
+GET {{prospa8w_ok_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

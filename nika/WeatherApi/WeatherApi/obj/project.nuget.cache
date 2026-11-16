@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "O45vfTDFxhc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Praktiki3\\Git\\nika\\WeatherApi\\WeatherApi\\WeatherApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Praktiki3\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\Praktiki3\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}

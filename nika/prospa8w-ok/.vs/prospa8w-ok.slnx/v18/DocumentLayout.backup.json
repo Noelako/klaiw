@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0304F55C-FFDB-497A-A85B-43DE5EE8F653}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\controllers\\pelatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0304F55C-FFDB-497A-A85B-43DE5EE8F653}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\controllers\\pelatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0304F55C-FFDB-497A-A85B-43DE5EE8F653}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0304F55C-FFDB-497A-A85B-43DE5EE8F653}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0304F55C-FFDB-497A-A85B-43DE5EE8F653}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\pelates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0304F55C-FFDB-497A-A85B-43DE5EE8F653}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\pelates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "pelates.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\pelates.cs",
+              "RelativeDocumentMoniker": "prospa8w-ok\\pelates.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\pelates.cs",
+              "RelativeToolTip": "prospa8w-ok\\pelates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:22:10.446Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\Program.cs",
+              "RelativeDocumentMoniker": "prospa8w-ok\\Program.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\Program.cs",
+              "RelativeToolTip": "prospa8w-ok\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:26:24.622Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pelatesController.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\Controllers\\pelatesController.cs",
+              "RelativeDocumentMoniker": "prospa8w-ok\\Controllers\\pelatesController.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\Controllers\\pelatesController.cs",
+              "RelativeToolTip": "prospa8w-ok\\Controllers\\pelatesController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowHUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:24:43.158Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

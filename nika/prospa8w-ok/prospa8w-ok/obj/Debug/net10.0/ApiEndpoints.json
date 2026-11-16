@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "HelpAPI.Controllers.DatabaseController",
+    "Method": "GetTables",
+    "RelativePath": "api/database/tables",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HelpAPI.Controllers.DatabaseController",
+    "Method": "GetTable",
+    "RelativePath": "api/database/tables/{tableName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tableName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

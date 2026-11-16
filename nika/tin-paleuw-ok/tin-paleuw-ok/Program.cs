@@ -12,7 +12,7 @@ namespace HelpmePLEASE
         {
             //deleteweirdos.deleteness(49);
             //selectweirdos.selectness(49);
-            insertweirdos.insertness("giorgakos","giorgopoulos","giorgior",234567);
+            insertweirdos.insertness("maria","marios","marmaria",2345678);
            
             Console.WriteLine("ididit");
 

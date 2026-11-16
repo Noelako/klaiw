@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SQLite + C#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6ae626aa680bbdb12ccd08d53dc3204d390071a2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c89e38e7593ed0666ec18110227c987fbda99162")]
 [assembly: System.Reflection.AssemblyProductAttribute("SQLite + C#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SQLite + C#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
