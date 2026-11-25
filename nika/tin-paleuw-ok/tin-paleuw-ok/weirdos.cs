@@ -12,5 +12,9 @@ namespace HelpmePLEASE
         public string EMAIL { get; set; }
         public int PHONE { get; set; }
 
+        public int id {  get; set; }
+        public int polla_pragmata { get; set; }
+        public int liga_pragmata { get; set; }
+
     }
 }

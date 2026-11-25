@@ -82,5 +82,23 @@ namespace HelpAPI.Services
             return connection.State ==
                 System.Data.ConnectionState.Open;
         }
+        // ACTION 7: GET ROW BY ID
+
+        public Dictionary<string, object?> GetRowById(
+            string tableName,
+            int id)
+        {
+            return _rowService.GetRowById(tableName, id);
+        }
+        public Dictionary<string, object?> GetColumnById(
+        string tableName,
+        int id,
+        string columnName)
+        {
+            return _rowService.GetColumnById(
+                tableName,
+                id,
+                columnName);
+        }
     }
 }

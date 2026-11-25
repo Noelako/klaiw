@@ -129,6 +129,24 @@ namespace HelpAPI.Controllers
                 });
             }
         }
+        [HttpGet("tables/{tableName}/{id}")]
+        public IActionResult GetRowById(
+    string tableName,
+    long id)
+        {
+            try
+            {
+                var result = _databaseService.GetRowById(
+                    tableName,
+                    id);
+
+                return Ok(result);
+            }
+            catch (KeyNotFoundException ex)
+            {
+                return NotFound(ex.Message);
+            }
+        }
 
         //  /api/database/status
 

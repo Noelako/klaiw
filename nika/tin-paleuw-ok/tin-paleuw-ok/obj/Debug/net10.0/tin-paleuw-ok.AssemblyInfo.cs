@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tin-paleuw-ok")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c89e38e7593ed0666ec18110227c987fbda99162")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f4e6bc331e0e7eff2dbbcdc8b07e3e7fb8a9461")]
 [assembly: System.Reflection.AssemblyProductAttribute("tin-paleuw-ok")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tin-paleuw-ok")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

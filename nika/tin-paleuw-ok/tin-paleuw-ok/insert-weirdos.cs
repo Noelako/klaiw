@@ -6,7 +6,7 @@ namespace HelpmePLEASE
 {
     internal class insertweirdos
     {
-        public static void insertness(string NAME, string FAMILYNAME, string EMAIL, int PHONE)
+        public static void insertness(int id , int polla_pragmata, int liga_pragmata)
         {
 
 
@@ -18,17 +18,16 @@ namespace HelpmePLEASE
             connection.Open();
 
             string insertQuery = @"
-        INSERT INTO BIG_JOHN
-        (NAME, FAMILYNAME, EMAIL, PHONE)
+        INSERT INTO den_jerw
+        (id, polla_pragmata, liga_pragmata)
         VALUES
-        (@NAME, @FAMILYNAME, @EMAIL, @PHONE);";
+        (@id,@polla_pragmata,@liga_pragmata);";
 
             connection.Execute(insertQuery, new
             {
-                NAME,
-                FAMILYNAME,
-                EMAIL,
-                PHONE
+                id,
+                polla_pragmata,
+                liga_pragmata
             });
 
             Console.WriteLine("ididit");
