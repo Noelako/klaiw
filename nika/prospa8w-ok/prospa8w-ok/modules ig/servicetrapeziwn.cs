@@ -1,5 +1,4 @@
-﻿
-using Microsoft.Data.Sqlite;
+﻿using Microsoft.Data.Sqlite;
 using HelpAPI.Data;
 using HelpAPI.Models;
 
@@ -14,12 +13,11 @@ namespace HelpAPI.Services
             _databaseConnection = databaseConnection;
         }
 
-        
-
-        public List<TrapezInfo> GetAllTables()
+        public async Task<List<TrapezInfo>> GetAllTablesAsync(
+            CancellationToken cancellationToken = default)
         {
-            using var connection =
-                _databaseConnection.OpenConnection();
+            await using var connection =
+                await _databaseConnection.OpenConnectionAsync(cancellationToken);
 
             const string sql = @"
                 SELECT name
@@ -28,12 +26,15 @@ namespace HelpAPI.Services
                 AND name NOT LIKE 'sqlite_%'
                 ORDER BY name";
 
-            using var command = new SqliteCommand(sql, connection);
-            using var reader = command.ExecuteReader();
+            await using var command =
+                new SqliteCommand(sql, connection);
+
+            await using var reader =
+                await command.ExecuteReaderAsync(cancellationToken);
 
             var tables = new List<TrapezInfo>();
 
-            while (reader.Read())
+            while (await reader.ReadAsync(cancellationToken))
             {
                 tables.Add(new TrapezInfo
                 {
@@ -44,12 +45,12 @@ namespace HelpAPI.Services
             return tables;
         }
 
-        
-
-        public bool TableExists(string tableName)
+        public async Task<bool> TableExistsAsync(
+            string tableName,
+            CancellationToken cancellationToken = default)
         {
-            using var connection =
-                _databaseConnection.OpenConnection();
+            await using var connection =
+                await _databaseConnection.OpenConnectionAsync(cancellationToken);
 
             const string sql = @"
                 SELECT COUNT(*)
@@ -57,11 +58,15 @@ namespace HelpAPI.Services
                 WHERE type = 'table'
                 AND name = @name";
 
-            using var command = new SqliteCommand(sql, connection);
+            await using var command =
+                new SqliteCommand(sql, connection);
 
             command.Parameters.AddWithValue("@name", tableName);
 
-            return Convert.ToInt64(command.ExecuteScalar()) > 0;
+            var result =
+                await command.ExecuteScalarAsync(cancellationToken);
+
+            return Convert.ToInt64(result) > 0;
         }
     }
 }

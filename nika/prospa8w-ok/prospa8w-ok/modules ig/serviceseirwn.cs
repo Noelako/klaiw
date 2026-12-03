@@ -1,5 +1,4 @@
-﻿
-using Microsoft.Data.Sqlite;
+﻿using Microsoft.Data.Sqlite;
 using HelpAPI.Data;
 using HelpAPI.Models;
 
@@ -18,32 +17,39 @@ namespace HelpAPI.Services
             _tableService = tableService;
         }
 
-       
-
-        public Trapezata GetRowsFromTable(string tableName)
+        public async Task<Trapezata> GetRowsFromTableAsync(
+            string tableName,
+            CancellationToken cancellationToken = default)
         {
-            if (!_tableService.TableExists(tableName))
+            if (!await _tableService.TableExistsAsync(
+                tableName, cancellationToken))
             {
                 throw new KeyNotFoundException(
                     $"Table '{tableName}' was not found.");
             }
 
-            using var connection =
-                _databaseConnection.OpenConnection();
+            await using var connection =
+                await _databaseConnection.OpenConnectionAsync(cancellationToken);
 
             string escapedTable =
                 tableName.Replace("\"", "\"\"");
 
-            string sql = $"SELECT * FROM \"{escapedTable}\"";
+            string sql =
+                $"SELECT * FROM \"{escapedTable}\"";
 
-            using var command = new SqliteCommand(sql, connection);
-            using var reader = command.ExecuteReader();
+            await using var command =
+                new SqliteCommand(sql, connection);
 
-            var rows = new List<Dictionary<string, object?>>();
+            await using var reader =
+                await command.ExecuteReaderAsync(cancellationToken);
 
-            while (reader.Read())
+            var rows =
+                new List<Dictionary<string, object?>>();
+
+            while (await reader.ReadAsync(cancellationToken))
             {
-                var row = new Dictionary<string, object?>();
+                var row =
+                    new Dictionary<string, object?>();
 
                 for (int i = 0; i < reader.FieldCount; i++)
                 {
@@ -67,61 +73,72 @@ namespace HelpAPI.Services
             };
         }
 
-        
-
-        public long GetRowCount(string tableName)
+        public async Task<long> GetRowCountAsync(
+            string tableName,
+            CancellationToken cancellationToken = default)
         {
-            if (!_tableService.TableExists(tableName))
+            if (!await _tableService.TableExistsAsync(
+                tableName, cancellationToken))
             {
                 throw new KeyNotFoundException(
                     $"Table '{tableName}' was not found.");
             }
 
-            using var connection =
-                _databaseConnection.OpenConnection();
+            await using var connection =
+                await _databaseConnection.OpenConnectionAsync(cancellationToken);
 
             string escapedTable =
                 tableName.Replace("\"", "\"\"");
 
-            string sql = $"SELECT COUNT(*) FROM \"{escapedTable}\"";
+            string sql =
+                $"SELECT COUNT(*) FROM \"{escapedTable}\"";
 
-            using var command = new SqliteCommand(sql, connection);
+            await using var command =
+                new SqliteCommand(sql, connection);
 
-            return Convert.ToInt64(command.ExecuteScalar());
+            var result =
+                await command.ExecuteScalarAsync(cancellationToken);
+
+            return Convert.ToInt64(result);
         }
 
-
-        public Dictionary<string, object?> GetRowById(
-        string tableName,
-        long id)
+        public async Task<Dictionary<string, object?>> GetRowByIdAsync(
+            string tableName,
+            long id,
+            CancellationToken cancellationToken = default)
         {
-            if (!_tableService.TableExists(tableName))
+            if (!await _tableService.TableExistsAsync(
+                tableName, cancellationToken))
             {
                 throw new KeyNotFoundException(
                     $"Table '{tableName}' was not found.");
             }
 
-            using var connection =
-                _databaseConnection.OpenConnection();
+            await using var connection =
+                await _databaseConnection.OpenConnectionAsync(cancellationToken);
 
             string escapedTable =
                 tableName.Replace("\"", "\"\"");
 
-            string sql = $"SELECT * FROM \"{escapedTable}\" WHERE Id = @id";
+            string sql =
+                $"SELECT * FROM \"{escapedTable}\" WHERE Id = @id";
 
-            using var command = new SqliteCommand(sql, connection);
+            await using var command =
+                new SqliteCommand(sql, connection);
 
             command.Parameters.AddWithValue("@id", id);
 
-            using var reader = command.ExecuteReader();
+            await using var reader =
+                await command.ExecuteReaderAsync(cancellationToken);
 
-            if (!reader.Read())
+            if (!await reader.ReadAsync(cancellationToken))
             {
                 throw new KeyNotFoundException(
                     $"No row with ID '{id}' was found in table '{tableName}'.");
             }
 
-            var row = new Dictionary<string, object?>();
+            var row =
+                new Dictionary<string, object?>();
 
             for (int i = 0; i < reader.FieldCount; i++)
             {
@@ -136,39 +153,53 @@ namespace HelpAPI.Services
 
             return row;
         }
-        public Dictionary<string, object?> GetColumnById(
-        string tableName,
-        long id,
-        string columnName)
+
+        public async Task<Dictionary<string, object?>> GetColumnByIdAsync(
+            string tableName,
+            long id,
+            string columnName,
+            CancellationToken cancellationToken = default)
         {
-            if (!_tableService.TableExists(tableName))
+            if (!await _tableService.TableExistsAsync(
+                tableName, cancellationToken))
             {
                 throw new KeyNotFoundException(
                     $"Table '{tableName}' was not found.");
             }
 
-            using var connection =
-                _databaseConnection.OpenConnection();
+            string escapedTable =
+                tableName.Replace("\"", "\"\"");
 
-            string sql = $"SELECT \"{columnName}\" FROM \"{tableName}\" WHERE Id = @id";
+            string escapedColumn =
+                columnName.Replace("\"", "\"\"");
 
-            using var command = new SqliteCommand(sql, connection);
+            await using var connection =
+                await _databaseConnection.OpenConnectionAsync(cancellationToken);
+
+            string sql =
+                $"SELECT \"{escapedColumn}\" FROM \"{escapedTable}\" WHERE Id = @id";
+
+            await using var command =
+                new SqliteCommand(sql, connection);
 
             command.Parameters.AddWithValue("@id", id);
 
-            using var reader = command.ExecuteReader();
+            await using var reader =
+                await command.ExecuteReaderAsync(cancellationToken);
 
-            if (!reader.Read())
+            if (!await reader.ReadAsync(cancellationToken))
             {
                 throw new KeyNotFoundException(
                     $"ID '{id}' was not found.");
             }
 
             return new Dictionary<string, object?>
-    {
-        { columnName, reader.IsDBNull(0) ? null : reader.GetValue(0) }
-    };
+            {
+                {
+                    columnName,
+                    reader.IsDBNull(0) ? null : reader.GetValue(0)
+                }
+            };
         }
     }
-
 }

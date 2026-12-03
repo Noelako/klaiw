@@ -15,8 +15,16 @@
       "RelativeMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\modules ig\\serviceseirwn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\girlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\modules ig\\girlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\servicetrapeziwn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\modules ig\\servicetrapeziwn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\vasiconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\modules ig\\vasiconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -33,14 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\trapezinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\modules ig\\trapezinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\vasiconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\modules ig\\vasiconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\girlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|solutionrelative:prospa8w-ok\\modules ig\\girlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{40082EBF-2C84-BD90-22D8-8FD848C4E4DE}|prospa8w-ok\\prospa8w-ok.csproj|c:\\users\\praktiki3\\git\\nika\\prospa8w-ok\\prospa8w-ok\\prospa8w-ok.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
@@ -68,15 +68,14 @@
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\serviceseirwn.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\serviceseirwn.cs",
               "RelativeToolTip": "prospa8w-ok\\modules ig\\serviceseirwn.cs",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAuwIcAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAwMwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T12:16:38.249Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "columnfo.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\columnfo.cs",
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\columnfo.cs",
@@ -85,12 +84,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T11:35:20.428Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\appsettings.json",
               "RelativeDocumentMoniker": "prospa8w-ok\\appsettings.json",
@@ -99,21 +97,19 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-11-16T11:24:06.248Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "servicetrapeziwn.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\servicetrapeziwn.cs",
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\servicetrapeziwn.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\servicetrapeziwn.cs",
               "RelativeToolTip": "prospa8w-ok\\modules ig\\servicetrapeziwn.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAwwDQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T12:10:50.343Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -124,15 +120,14 @@
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\servicevasis.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\servicevasis.cs",
               "RelativeToolTip": "prospa8w-ok\\modules ig\\servicevasis.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAYwF4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAuwHkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T12:18:15.044Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "trapezata.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\trapezata.cs",
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\trapezata.cs",
@@ -145,7 +140,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "trapezinfo.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\trapezinfo.cs",
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\trapezinfo.cs",
@@ -158,13 +153,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 5,
               "Title": "vasiconnection.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\vasiconnection.cs",
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\vasiconnection.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\vasiconnection.cs",
               "RelativeToolTip": "prospa8w-ok\\modules ig\\vasiconnection.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T11:26:22.533Z",
               "OwnerCaption": "%2"
@@ -177,7 +172,7 @@
               "RelativeDocumentMoniker": "prospa8w-ok\\Controllers\\pelatesController.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\Controllers\\pelatesController.cs",
               "RelativeToolTip": "prospa8w-ok\\Controllers\\pelatesController.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAcwGkAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwJoAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-12T13:24:43.158Z",
               "EditorCaption": "",
@@ -185,13 +180,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 3,
               "Title": "girlservice.cs",
               "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\girlservice.cs",
               "RelativeDocumentMoniker": "prospa8w-ok\\modules ig\\girlservice.cs",
               "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\prospa8w-ok\\prospa8w-ok\\modules ig\\girlservice.cs",
               "RelativeToolTip": "prospa8w-ok\\modules ig\\girlservice.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAwwBMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwDwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T12:16:57.4Z",
               "OwnerCaption": "%2"

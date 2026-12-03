@@ -1,5 +1,4 @@
-﻿
-using Microsoft.Data.Sqlite;
+﻿using Microsoft.Data.Sqlite;
 using HelpAPI.Data;
 using HelpAPI.Models;
 
@@ -18,29 +17,35 @@ namespace HelpAPI.Services
             _tableService = tableService;
         }
 
-
-        public List<Columnfo> GetColumns(string tableName)
+        public async Task<List<Columnfo>> GetColumnsAsync(
+            string tableName,
+            CancellationToken cancellationToken = default)
         {
-            if (!_tableService.TableExists(tableName))
+            if (!await _tableService.TableExistsAsync(
+                tableName, cancellationToken))
             {
                 throw new KeyNotFoundException(
                     $"Table '{tableName}' was not found.");
             }
 
-            using var connection =
-                _databaseConnection.OpenConnection();
+            await using var connection =
+                await _databaseConnection.OpenConnectionAsync(cancellationToken);
 
             string escapedTable =
                 tableName.Replace("\"", "\"\"");
 
-            string sql = $"PRAGMA table_info(\"{escapedTable}\")";
+            string sql =
+                $"PRAGMA table_info(\"{escapedTable}\")";
 
-            using var command = new SqliteCommand(sql, connection);
-            using var reader = command.ExecuteReader();
+            await using var command =
+                new SqliteCommand(sql, connection);
+
+            await using var reader =
+                await command.ExecuteReaderAsync(cancellationToken);
 
             var columns = new List<Columnfo>();
 
-            while (reader.Read())
+            while (await reader.ReadAsync(cancellationToken))
             {
                 columns.Add(new Columnfo
                 {

@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\controllers\\pelatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\controllers\\pelatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\services\\servicevasis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\services\\servicevasis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\services\\servicetrapeziwn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\services\\servicetrapeziwn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\services\\serviceseirwn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\services\\serviceseirwn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\services\\girlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\services\\girlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\models\\columnfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\models\\columnfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\models\\trapezata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\models\\trapezata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\models\\trapezinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\models\\trapezinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\data\\vasiconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\data\\vasiconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|c:\\users\\praktiki3\\git\\nika\\bakery\\bakery\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF4844B-1D27-9E60-2884-62D88143B5E0}|bakery\\bakery.csproj|solutionrelative:bakery\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceVasis.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\ServiceVasis.cs",
+              "RelativeDocumentMoniker": "bakery\\Services\\ServiceVasis.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\ServiceVasis.cs",
+              "RelativeToolTip": "bakery\\Services\\ServiceVasis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:48:33.442Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceTrapeziwn.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\ServiceTrapeziwn.cs",
+              "RelativeDocumentMoniker": "bakery\\Services\\ServiceTrapeziwn.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\ServiceTrapeziwn.cs",
+              "RelativeToolTip": "bakery\\Services\\ServiceTrapeziwn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:48:32.391Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceSeirwn.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\ServiceSeirwn.cs",
+              "RelativeDocumentMoniker": "bakery\\Services\\ServiceSeirwn.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\ServiceSeirwn.cs",
+              "RelativeToolTip": "bakery\\Services\\ServiceSeirwn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:48:30.857Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GirlService.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\GirlService.cs",
+              "RelativeDocumentMoniker": "bakery\\Services\\GirlService.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Services\\GirlService.cs",
+              "RelativeToolTip": "bakery\\Services\\GirlService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:48:28.154Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PelatesController.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Controllers\\PelatesController.cs",
+              "RelativeDocumentMoniker": "bakery\\Controllers\\PelatesController.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Controllers\\PelatesController.cs",
+              "RelativeToolTip": "bakery\\Controllers\\PelatesController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAD4v1EAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:48:02.317Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrapezInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Models\\TrapezInfo.cs",
+              "RelativeDocumentMoniker": "bakery\\Models\\TrapezInfo.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Models\\TrapezInfo.cs",
+              "RelativeToolTip": "bakery\\Models\\TrapezInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:47:53.072Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Trapezata.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Models\\Trapezata.cs",
+              "RelativeDocumentMoniker": "bakery\\Models\\Trapezata.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Models\\Trapezata.cs",
+              "RelativeToolTip": "bakery\\Models\\Trapezata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:47:50.418Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Columnfo.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Models\\Columnfo.cs",
+              "RelativeDocumentMoniker": "bakery\\Models\\Columnfo.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Models\\Columnfo.cs",
+              "RelativeToolTip": "bakery\\Models\\Columnfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:47:47.037Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VasiConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Data\\VasiConnection.cs",
+              "RelativeDocumentMoniker": "bakery\\Data\\VasiConnection.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Data\\VasiConnection.cs",
+              "RelativeToolTip": "bakery\\Data\\VasiConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:47:42.86Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Program.cs",
+              "RelativeDocumentMoniker": "bakery\\Program.cs",
+              "ToolTip": "C:\\Users\\Praktiki3\\Git\\nika\\bakery\\bakery\\Program.cs",
+              "RelativeToolTip": "bakery\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:47:37.452Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

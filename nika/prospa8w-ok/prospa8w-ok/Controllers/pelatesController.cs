@@ -1,4 +1,3 @@
-
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Data.Sqlite;
 using HelpAPI.Services;
@@ -16,14 +15,17 @@ namespace HelpAPI.Controllers
             _databaseService = databaseService;
         }
 
-        //  /api/database/tables
+        //  api/database/tables
+
+
 
         [HttpGet("tables")]
-        public IActionResult GetTables()
+        public async Task<IActionResult> GetTables(
+            CancellationToken cancellationToken)
         {
             try
             {
-                return Ok(_databaseService.GetDatabaseContents());
+                return Ok(await _databaseService.GetAllTablesAsync(cancellationToken));
             }
             catch (SqliteException)
             {
@@ -41,14 +43,21 @@ namespace HelpAPI.Controllers
             }
         }
 
-        //  /api/database/tables/BIG_JOHN
+
+
+        // api/database/tables/BIG_JOHN
 
         [HttpGet("tables/{tableName}")]
-        public IActionResult GetTable(string tableName)
+        [HttpGet("{tableName}")]
+        public async Task<IActionResult> GetTable(
+            string tableName,
+            CancellationToken cancellationToken)
         {
             try
             {
-                return Ok(_databaseService.GetTable(tableName));
+                return Ok(
+                    await _databaseService.GetTableAsync(
+                        tableName, cancellationToken));
             }
             catch (KeyNotFoundException)
             {
@@ -74,14 +83,19 @@ namespace HelpAPI.Controllers
             }
         }
 
-        // /api/database/tables/BIG_JOHN/columns
+        //  api/database/tables/BIG_JOHN/columns
 
         [HttpGet("tables/{tableName}/columns")]
-        public IActionResult GetColumns(string tableName)
+        [HttpGet("{tableName}/columns")]
+        public async Task<IActionResult> GetColumns(
+            string tableName,
+            CancellationToken cancellationToken)
         {
             try
             {
-                return Ok(_databaseService.GetColumns(tableName));
+                return Ok(
+                    await _databaseService.GetColumnsAsync(
+                        tableName, cancellationToken));
             }
             catch (KeyNotFoundException)
             {
@@ -100,17 +114,22 @@ namespace HelpAPI.Controllers
             }
         }
 
-        //  /api/database/tables/BIG_JOHN/count
+        //  api/database/tables/BIG_JOHN/count
 
         [HttpGet("tables/{tableName}/count")]
-        public IActionResult GetRowCount(string tableName)
+        [HttpGet("{tableName}/count")]
+        public async Task<IActionResult> GetRowCount(
+            string tableName,
+            CancellationToken cancellationToken)
         {
             try
             {
                 return Ok(new
                 {
                     Table = tableName,
-                    TotalRows = _databaseService.GetRowCount(tableName)
+                    TotalRows =
+                        await _databaseService.GetRowCountAsync(
+                            tableName, cancellationToken)
                 });
             }
             catch (KeyNotFoundException)
@@ -129,16 +148,21 @@ namespace HelpAPI.Controllers
                 });
             }
         }
-        [HttpGet("tables/{tableName}/{id}")]
-        public IActionResult GetRowById(
-    string tableName,
-    long id)
+
+        //  api/database/tables/BIG_JOHN/45
+
+        [HttpGet("tables/{tableName}/{id:long}")]
+        [HttpGet("{tableName}/{id:long}")]
+        public async Task<IActionResult> GetRowById(
+            string tableName,
+            long id,
+            CancellationToken cancellationToken)
         {
             try
             {
-                var result = _databaseService.GetRowById(
-                    tableName,
-                    id);
+                var result =
+                    await _databaseService.GetRowByIdAsync(
+                        tableName, id, cancellationToken);
 
                 return Ok(result);
             }
@@ -146,21 +170,33 @@ namespace HelpAPI.Controllers
             {
                 return NotFound(ex.Message);
             }
+            catch (SqliteException)
+            {
+                return StatusCode(500, new
+                {
+                    Error = "SQLite database error"
+                });
+            }
         }
 
-        //  /api/database/status
+        //  api/database/status
 
         [HttpGet("status")]
-        public IActionResult GetDatabaseStatus()
+        public async Task<IActionResult> GetDatabaseStatus(
+            CancellationToken cancellationToken)
         {
             try
             {
                 return Ok(new
                 {
                     Database = "SQLite",
-                    Status = _databaseService.IsDatabaseAvailable()
+
+                    Status =
+                        await _databaseService.IsDatabaseAvailableAsync(
+                            cancellationToken)
                         ? "Connected"
                         : "Disconnected",
+
                     ReadOnly = true
                 });
             }

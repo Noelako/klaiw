@@ -1,5 +1,4 @@
-﻿
-using Microsoft.Data.Sqlite;
+﻿using Microsoft.Data.Sqlite;
 using Microsoft.Extensions.Configuration;
 
 namespace HelpAPI.Data
@@ -16,13 +15,21 @@ namespace HelpAPI.Data
                     "Database connection string is missing.");
         }
 
-        public SqliteConnection OpenConnection()
+        public async Task<SqliteConnection> OpenConnectionAsync(
+            CancellationToken cancellationToken = default)
         {
             var connection = new SqliteConnection(_connectionString);
 
-            connection.Open();
-
-            return connection;
+            try
+            {
+                await connection.OpenAsync(cancellationToken);
+                return connection;
+            }
+            catch
+            {
+                await connection.DisposeAsync();
+                throw;
+            }
         }
     }
 }

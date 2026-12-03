@@ -1,0 +1,48 @@
+@bakery_HostAddress = http://localhost:5050
+
+### Get all tables
+GET {{bakery_HostAddress}}/api/database/tables
+Accept: application/json
+
+### Get all rows from a table (replace TABLE_NAME)
+GET {{bakery_HostAddress}}/api/database/tables/TABLE_NAME
+Accept: application/json
+
+### Get table columns
+GET {{bakery_HostAddress}}/api/database/tables/TABLE_NAME/columns
+Accept: application/json
+
+### Get a row by ID
+GET {{bakery_HostAddress}}/api/database/tables/TABLE_NAME/1
+Accept: application/json
+
+### Insert a row (replace TABLE_NAME and use real column names)
+POST {{bakery_HostAddress}}/api/database/tables/TABLE_NAME
+Content-Type: application/json
+
+{
+  "Name": "Example"
+}
+
+### Replace a row - PUT needs all non-primary-key columns
+PUT {{bakery_HostAddress}}/api/database/tables/TABLE_NAME/1
+Content-Type: application/json
+
+{
+  "Name": "Updated example"
+}
+
+### Partially update a row
+PATCH {{bakery_HostAddress}}/api/database/tables/TABLE_NAME/1
+Content-Type: application/json
+
+{
+  "Name": "Partially updated example"
+}
+
+### Delete a row
+DELETE {{bakery_HostAddress}}/api/database/tables/TABLE_NAME/1
+
+### Database status
+GET {{bakery_HostAddress}}/api/database/status
+Accept: application/json
